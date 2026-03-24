@@ -1,0 +1,13 @@
+<suite name="EcommerceSuite">
+
+  <listeners>
+    <listener class-name="RahulShettyAcademy.resources.Listeners"/>
+  </listeners>
+
+  <test name="E2E Tests">
+    <classes>
+      <class name="RahulShettyAcademy.pageobjectmodel.StandAloneE2E"/>
+    </classes>
+  </test>
+
+</suite>
